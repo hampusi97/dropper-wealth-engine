@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "desk ergonomics"
 product: "SpineAlign 3-in-1 Heated Cervical Traction Cradle"
 price: 59
-updated: 2026-11-29
+updated: 2026-12-01
 ---
 
 # Physical Therapy Clinics & Remote Tech Teams: Bulk Pricing on Posture (10+ Units)
