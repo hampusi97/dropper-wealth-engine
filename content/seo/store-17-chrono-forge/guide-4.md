@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "nh35 automatic"
 product: "ChronoForge Grade-5 Titanium Field Watch"
 price: 149
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # Corporate Gifting & Outdoor Retailers: Bulk Pricing on Field Watches (10+ Units)
