@@ -5,7 +5,7 @@ slug: versus
 target_keyword: "digital planner goodnotes"
 product: "2027 Checkered Lay-Flat Weekly Planner"
 price: 39
-updated: 2026-12-05
+updated: 2026-12-06
 ---
 
 # 2027 Checkered Lay-Flat Weekly Planner vs the $14.00 Alternative

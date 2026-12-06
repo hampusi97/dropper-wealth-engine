@@ -1,30 +1,30 @@
 {
-  "ranAt": "2026-12-05T21:13:57.234Z",
-  "durationMs": 11029,
+  "ranAt": "2026-12-06T21:10:16.834Z",
+  "durationMs": 10916,
   "mode": "full",
   "steps": [
     {
       "name": "fleet config",
       "ok": true,
-      "ms": 33,
+      "ms": 34,
       "detail": "fleet config: 17 stores"
     },
     {
       "name": "catalogs",
       "ok": true,
-      "ms": 39,
+      "ms": 38,
       "detail": "margin: min 72.1% avg 74.3% max 77.5%"
     },
     {
       "name": "feeds",
       "ok": true,
-      "ms": 33,
+      "ms": 38,
       "detail": "feeds: 17 files, 204 items"
     },
     {
       "name": "content",
       "ok": true,
-      "ms": 42,
+      "ms": 39,
       "detail": "content: 68 SEO guides, 85 ad scripts, 170 lifecycle emails, 17 creator briefs"
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "storefronts",
       "ok": true,
-      "ms": 52,
+      "ms": 49,
       "detail": "[storefront] done — 17 storefronts, 119 files"
     },
     {
@@ -48,19 +48,19 @@
     {
       "name": "themes",
       "ok": true,
-      "ms": 78,
+      "ms": 84,
       "detail": "[theme] done — 17 themes, 578 files"
     },
     {
       "name": "theme QA",
       "ok": true,
-      "ms": 53,
+      "ms": 59,
       "detail": "=== PASS — 0 error(s) across 17 themes ==="
     },
     {
       "name": "daily report",
       "ok": true,
-      "ms": 84,
+      "ms": 59,
       "detail": "daily report: TEMPLATE (no real sales yet) — net $0.00, run rate $0.00/mo"
     }
   ],
@@ -80,8 +80,8 @@
     {
       "id": "03-uptime-speed",
       "ok": false,
-      "ms": 10480,
-      "summary": "{\"ok\":false,\"live\":5,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":155,\"live\":false,\"error\":\"TypeError\"},{\"s"
+      "ms": 10382,
+      "summary": "{\"ok\":false,\"live\":5,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":84,\"live\":false,\"error\":\"TypeError\"},{\"st"
     },
     {
       "id": "04-trend-arbitrage",
@@ -116,13 +116,13 @@
     {
       "id": "09-aesthetic-qa",
       "ok": true,
-      "ms": 57,
+      "ms": 55,
       "summary": "pass"
     },
     {
       "id": "10-bundle-sub",
       "ok": true,
-      "ms": 2,
+      "ms": 1,
       "summary": "pass"
     },
     {
@@ -140,19 +140,19 @@
     {
       "id": "13-google-merchant",
       "ok": true,
-      "ms": 2,
+      "ms": 1,
       "summary": "pass"
     },
     {
       "id": "14-programmatic-seo",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
       "id": "15-viral-affiliate",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "summary": "pass"
     },
     {
