@@ -5,7 +5,7 @@ slug: review
 target_keyword: "montessori math"
 product: "WonderHive 10-Frame Sensory Math Kit"
 price: 34
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # WonderHive 10-Frame Sensory Math Kit Review: Is $34.00 Worth It?

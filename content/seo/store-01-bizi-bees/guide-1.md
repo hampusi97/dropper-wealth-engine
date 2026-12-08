@@ -5,7 +5,7 @@ slug: review
 target_keyword: "used books box"
 product: "The Utah Reader & Game Night Box"
 price: 44
-updated: 2026-12-06
+updated: 2026-12-08
 ---
 
 # The Utah Reader & Game Night Box Review: Is $44.00 Worth It?
