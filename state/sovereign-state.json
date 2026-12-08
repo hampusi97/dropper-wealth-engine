@@ -1,12 +1,12 @@
 {
-  "ranAt": "2026-12-08T02:52:54.096Z",
-  "durationMs": 11243,
+  "ranAt": "2026-12-08T23:58:47.426Z",
+  "durationMs": 12510,
   "mode": "full",
   "steps": [
     {
       "name": "fleet config",
       "ok": true,
-      "ms": 39,
+      "ms": 47,
       "detail": "fleet config: 17 stores"
     },
     {
@@ -18,37 +18,37 @@
     {
       "name": "feeds",
       "ok": true,
-      "ms": 41,
+      "ms": 42,
       "detail": "feeds: 17 files, 204 items"
     },
     {
       "name": "content",
       "ok": true,
-      "ms": 49,
+      "ms": 52,
       "detail": "content: 68 SEO guides, 85 ad scripts, 170 lifecycle emails, 17 creator briefs"
     },
     {
       "name": "bots",
       "ok": true,
-      "ms": 38,
+      "ms": 35,
       "detail": "bots: 0 modules written, 21 registered across 7 departments, 1400 credits allocated"
     },
     {
       "name": "storefronts",
       "ok": true,
-      "ms": 74,
+      "ms": 61,
       "detail": "[storefront] done — 17 storefronts, 119 files"
     },
     {
       "name": "storefront index",
       "ok": true,
-      "ms": 46,
+      "ms": 39,
       "detail": "store index: 17 storefronts linked"
     },
     {
       "name": "themes",
       "ok": true,
-      "ms": 115,
+      "ms": 105,
       "detail": "[theme] done — 17 themes, 578 files"
     },
     {
@@ -60,7 +60,7 @@
     {
       "name": "daily report",
       "ok": true,
-      "ms": 66,
+      "ms": 275,
       "detail": "daily report: TEMPLATE (no real sales yet) — net $0.00, run rate $0.00/mo"
     }
   ],
@@ -80,19 +80,19 @@
     {
       "id": "03-uptime-speed",
       "ok": false,
-      "ms": 10563,
-      "summary": "{\"ok\":false,\"live\":5,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":92,\"live\":false,\"error\":\"TypeError\"},{\"st"
+      "ms": 11643,
+      "summary": "{\"ok\":false,\"live\":5,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":196,\"live\":false,\"error\":\"TypeError\"},{\"s"
     },
     {
       "id": "04-trend-arbitrage",
       "ok": true,
-      "ms": 3,
+      "ms": 2,
       "summary": "pass"
     },
     {
       "id": "05-review-psych",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
@@ -134,7 +134,7 @@
     {
       "id": "12-b2b-wholesale",
       "ok": true,
-      "ms": 1,
+      "ms": 2,
       "summary": "pass"
     },
     {
@@ -158,25 +158,25 @@
     {
       "id": "16-cross-store",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
       "id": "17-lifecycle-email",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "summary": "pass"
     },
     {
       "id": "18-concierge-closer",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "summary": "pass"
     },
     {
       "id": "19-supply-router",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
