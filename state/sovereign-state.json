@@ -1,6 +1,6 @@
 {
-  "ranAt": "2026-12-10T04:00:02.800Z",
-  "durationMs": 11672,
+  "ranAt": "2026-12-11T06:29:48.199Z",
+  "durationMs": 11705,
   "mode": "full",
   "steps": [
     {
@@ -12,25 +12,25 @@
     {
       "name": "catalogs",
       "ok": true,
-      "ms": 40,
+      "ms": 37,
       "detail": "margin: min 72.1% avg 74.3% max 77.5%"
     },
     {
       "name": "feeds",
       "ok": true,
-      "ms": 34,
+      "ms": 35,
       "detail": "feeds: 17 files, 204 items"
     },
     {
       "name": "content",
       "ok": true,
-      "ms": 41,
+      "ms": 38,
       "detail": "content: 68 SEO guides, 85 ad scripts, 170 lifecycle emails, 17 creator briefs"
     },
     {
       "name": "bots",
       "ok": true,
-      "ms": 30,
+      "ms": 29,
       "detail": "bots: 0 modules written, 21 registered across 7 departments, 1400 credits allocated"
     },
     {
@@ -42,25 +42,25 @@
     {
       "name": "storefront index",
       "ok": true,
-      "ms": 30,
+      "ms": 32,
       "detail": "store index: 17 storefronts linked"
     },
     {
       "name": "themes",
       "ok": true,
-      "ms": 77,
+      "ms": 96,
       "detail": "[theme] done — 17 themes, 578 files"
     },
     {
       "name": "theme QA",
       "ok": true,
-      "ms": 57,
+      "ms": 58,
       "detail": "=== PASS — 0 error(s) across 17 themes ==="
     },
     {
       "name": "daily report",
       "ok": true,
-      "ms": 55,
+      "ms": 65,
       "detail": "daily report: TEMPLATE (no real sales yet) — net $0.00, run rate $0.00/mo"
     }
   ],
@@ -74,14 +74,14 @@
     {
       "id": "02-solver",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
       "id": "03-uptime-speed",
       "ok": false,
-      "ms": 11157,
-      "summary": "{\"ok\":false,\"live\":4,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":78,\"live\":false,\"error\":\"TypeError\"},{\"st"
+      "ms": 11159,
+      "summary": "{\"ok\":false,\"live\":4,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":114,\"live\":false,\"error\":\"TypeError\"},{\"s"
     },
     {
       "id": "04-trend-arbitrage",
@@ -92,13 +92,13 @@
     {
       "id": "05-review-psych",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "summary": "pass"
     },
     {
       "id": "06-digital-upsell",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
@@ -116,13 +116,13 @@
     {
       "id": "09-aesthetic-qa",
       "ok": true,
-      "ms": 55,
+      "ms": 61,
       "summary": "pass"
     },
     {
       "id": "10-bundle-sub",
       "ok": true,
-      "ms": 1,
+      "ms": 2,
       "summary": "pass"
     },
     {
@@ -134,13 +134,13 @@
     {
       "id": "12-b2b-wholesale",
       "ok": true,
-      "ms": 2,
+      "ms": 1,
       "summary": "pass"
     },
     {
       "id": "13-google-merchant",
       "ok": true,
-      "ms": 1,
+      "ms": 2,
       "summary": "pass"
     },
     {
@@ -170,13 +170,13 @@
     {
       "id": "18-concierge-closer",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "summary": "pass"
     },
     {
       "id": "19-supply-router",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "summary": "pass"
     },
     {
