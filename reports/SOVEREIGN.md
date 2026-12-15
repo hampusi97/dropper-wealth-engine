@@ -1,4 +1,4 @@
-# Sovereign maintainer run — 2026-12-14T04:18:28.668Z
+# Sovereign maintainer run — 2026-12-15T10:42:11.509Z
 
 - Mode: **full**
 - Duration: 11.2s
@@ -20,22 +20,22 @@
 ## The 21 bots
 - ✅ `01-omega-builder` — pass (1ms)
 - ✅ `02-solver` — pass (0ms)
-- ⚠️ `03-uptime-speed` — {"ok":false,"live":4,"of":17,"results":[{"store":"store-01-bizi-bees","url":"https://shopbizibees.com","status":0,"ms":134,"live":false,"error":"TypeError"},{"s (10671ms)
-- ✅ `04-trend-arbitrage` — pass (3ms)
+- ⚠️ `03-uptime-speed` — {"ok":false,"live":4,"of":17,"results":[{"store":"store-01-bizi-bees","url":"https://shopbizibees.com","status":0,"ms":101,"live":false,"error":"TypeError"},{"s (10767ms)
+- ✅ `04-trend-arbitrage` — pass (1ms)
 - ✅ `05-review-psych` — pass (0ms)
 - ✅ `06-digital-upsell` — pass (0ms)
-- ✅ `07-theme-compiler` — pass (1ms)
-- ✅ `08-scrolly-3d` — pass (0ms)
-- ✅ `09-aesthetic-qa` — pass (58ms)
-- ✅ `10-bundle-sub` — pass (2ms)
+- ✅ `07-theme-compiler` — pass (0ms)
+- ✅ `08-scrolly-3d` — pass (1ms)
+- ✅ `09-aesthetic-qa` — pass (47ms)
+- ✅ `10-bundle-sub` — pass (1ms)
 - ✅ `11-promo-loyalty` — pass (0ms)
-- ✅ `12-b2b-wholesale` — pass (1ms)
-- ✅ `13-google-merchant` — pass (2ms)
+- ✅ `12-b2b-wholesale` — pass (2ms)
+- ✅ `13-google-merchant` — pass (1ms)
 - ✅ `14-programmatic-seo` — pass (0ms)
 - ✅ `15-viral-affiliate` — pass (1ms)
 - ✅ `16-cross-store` — pass (0ms)
-- ✅ `17-lifecycle-email` — pass (1ms)
-- ✅ `18-concierge-closer` — pass (0ms)
+- ✅ `17-lifecycle-email` — pass (0ms)
+- ✅ `18-concierge-closer` — pass (1ms)
 - ✅ `19-supply-router` — pass (0ms)
-- ✅ `20-stock-failover` — pass (1ms)
+- ✅ `20-stock-failover` — pass (0ms)
 - ✅ `21-treasury-audit` — pass (0ms)
