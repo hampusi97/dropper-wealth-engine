@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "dog anxiety"
 product: "TerraPaw Human-Grade Orthopedic Bolster Dog Bed"
 price: 74
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 
 # Best Orthopedic Dog Beds in 2026: 5 Options Compared
