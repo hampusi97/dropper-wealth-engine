@@ -5,7 +5,7 @@ slug: versus
 target_keyword: "scent oil"
 product: "Solace Anodized Waterless Cold-Air Diffuser"
 price: 69
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Solace Anodized Waterless Cold-Air Diffuser vs the $19.00 Alternative
