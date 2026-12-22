@@ -5,7 +5,7 @@ slug: versus
 target_keyword: "packing cubes"
 product: "NomadCarry AirVac 40L Vacuum Backpack + Pump"
 price: 119
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 # NomadCarry AirVac 40L Vacuum Backpack + Pump vs the $19.00 Alternative
