@@ -5,7 +5,7 @@ slug: review
 target_keyword: "monitor light bar"
 product: "LumenDesk CRI 98+ Asymmetric Monitor Light Bar"
 price: 64
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # LumenDesk CRI 98+ Asymmetric Monitor Light Bar Review: Is $64.00 Worth It?
