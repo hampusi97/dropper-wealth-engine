@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "desk system"
 product: "2027 Checkered Lay-Flat Weekly Planner"
 price: 39
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Architecture Firms & Executive Teams: Bulk Pricing on Planner (10+ Units)
