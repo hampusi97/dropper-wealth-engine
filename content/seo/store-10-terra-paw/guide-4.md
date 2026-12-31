@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "enrichment dog"
 product: "TerraPaw Human-Grade Orthopedic Bolster Dog Bed"
 price: 74
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 # Vet Clinics, Kennels & Dog Hotels: Bulk Pricing on Dog Beds (10+ Units)

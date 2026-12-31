@@ -1,24 +1,24 @@
 {
-  "ranAt": "2026-12-30T20:08:29.097Z",
-  "durationMs": 11052,
+  "ranAt": "2026-12-31T20:27:59.056Z",
+  "durationMs": 11235,
   "mode": "full",
   "steps": [
     {
       "name": "fleet config",
       "ok": true,
-      "ms": 37,
+      "ms": 40,
       "detail": "fleet config: 17 stores"
     },
     {
       "name": "catalogs",
       "ok": true,
-      "ms": 46,
+      "ms": 47,
       "detail": "margin: min 72.1% avg 74.3% max 77.5%"
     },
     {
       "name": "feeds",
       "ok": true,
-      "ms": 42,
+      "ms": 43,
       "detail": "feeds: 17 files, 204 items"
     },
     {
@@ -30,13 +30,13 @@
     {
       "name": "bots",
       "ok": true,
-      "ms": 42,
+      "ms": 33,
       "detail": "bots: 0 modules written, 21 registered across 7 departments, 1400 credits allocated"
     },
     {
       "name": "storefronts",
       "ok": true,
-      "ms": 59,
+      "ms": 61,
       "detail": "[storefront] done — 17 storefronts, 119 files"
     },
     {
@@ -48,13 +48,13 @@
     {
       "name": "themes",
       "ok": true,
-      "ms": 102,
+      "ms": 109,
       "detail": "[theme] done — 17 themes, 578 files"
     },
     {
       "name": "theme QA",
       "ok": true,
-      "ms": 96,
+      "ms": 76,
       "detail": "=== PASS — 0 error(s) across 17 themes ==="
     },
     {
@@ -80,8 +80,8 @@
     {
       "id": "03-uptime-speed",
       "ok": false,
-      "ms": 10371,
-      "summary": "{\"ok\":false,\"live\":4,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":131,\"live\":false,\"error\":\"TypeError\"},{\"s"
+      "ms": 10565,
+      "summary": "{\"ok\":false,\"live\":4,\"of\":17,\"results\":[{\"store\":\"store-01-bizi-bees\",\"url\":\"https://shopbizibees.com\",\"status\":0,\"ms\":95,\"live\":false,\"error\":\"TypeError\"},{\"st"
     },
     {
       "id": "04-trend-arbitrage",
@@ -116,13 +116,13 @@
     {
       "id": "09-aesthetic-qa",
       "ok": true,
-      "ms": 71,
+      "ms": 75,
       "summary": "pass"
     },
     {
       "id": "10-bundle-sub",
       "ok": true,
-      "ms": 1,
+      "ms": 2,
       "summary": "pass"
     },
     {
@@ -134,7 +134,7 @@
     {
       "id": "12-b2b-wholesale",
       "ok": true,
-      "ms": 2,
+      "ms": 3,
       "summary": "pass"
     },
     {
