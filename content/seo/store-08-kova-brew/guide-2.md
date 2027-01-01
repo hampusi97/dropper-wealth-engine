@@ -1,14 +1,14 @@
 ---
-title: "Best Espresso Scales, Flow Control in 2026: 5 Options Compared"
+title: "Best Espresso Scales, Flow Control in 2027: 5 Options Compared"
 store: store-08-kova-brew
 slug: best-of
 target_keyword: "barista tools"
 product: "Kova 0.1g Auto-Timer Flow-Rate Espresso Scale"
 price: 54
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Espresso Scales, Flow Control in 2026: 5 Options Compared
+# Best Espresso Scales, Flow Control in 2027: 5 Options Compared
 
 We lined up the Kova 0.1g Auto-Timer Flow-Rate Espresso Scale against four alternatives people compare it with — including the $19.00 budget pick and the $44.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 

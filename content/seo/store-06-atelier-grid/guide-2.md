@@ -1,14 +1,14 @@
 ---
-title: "Best Archival Planners, Notebooks in 2026: 5 Options Compared"
+title: "Best Archival Planners, Notebooks in 2027: 5 Options Compared"
 store: store-06-atelier-grid
 slug: best-of
 target_keyword: "lay flat notebook"
 product: "2027 Checkered Lay-Flat Weekly Planner"
 price: 39
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Archival Planners, Notebooks in 2026: 5 Options Compared
+# Best Archival Planners, Notebooks in 2027: 5 Options Compared
 
 We lined up the 2027 Checkered Lay-Flat Weekly Planner against four alternatives people compare it with — including the $14.00 budget pick and the $39.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 

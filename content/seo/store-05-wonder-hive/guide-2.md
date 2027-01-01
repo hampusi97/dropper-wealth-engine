@@ -1,14 +1,14 @@
 ---
-title: "Best Screen-Free Sensory Math Kits in 2026: 5 Options Compared"
+title: "Best Screen-Free Sensory Math Kits in 2027: 5 Options Compared"
 store: store-05-wonder-hive
 slug: best-of
 target_keyword: "sensory kit"
 product: "WonderHive 10-Frame Sensory Math Kit"
 price: 34
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Screen-Free Sensory Math Kits in 2026: 5 Options Compared
+# Best Screen-Free Sensory Math Kits in 2027: 5 Options Compared
 
 We lined up the WonderHive 10-Frame Sensory Math Kit against four alternatives people compare it with — including the $19.00 budget pick and the $49.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 

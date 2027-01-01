@@ -1,14 +1,14 @@
 ---
-title: "Best Waterless Cold-Air Diffusers in 2026: 5 Options Compared"
+title: "Best Waterless Cold-Air Diffusers in 2027: 5 Options Compared"
 store: store-12-solace-aroma
 slug: best-of
 target_keyword: "hotel scent"
 product: "Solace Anodized Waterless Cold-Air Diffuser"
 price: 69
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Waterless Cold-Air Diffusers in 2026: 5 Options Compared
+# Best Waterless Cold-Air Diffusers in 2027: 5 Options Compared
 
 We lined up the Solace Anodized Waterless Cold-Air Diffuser against four alternatives people compare it with — including the $19.00 budget pick and the $54.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 

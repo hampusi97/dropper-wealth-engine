@@ -1,14 +1,14 @@
 ---
-title: "Best Brass Grow Lights in 2026: 5 Options Compared"
+title: "Best Brass Grow Lights in 2027: 5 Options Compared"
 store: store-15-verde-hydro
 slug: best-of
 target_keyword: "self watering planter"
 product: "VerdeHydro 4000K Brass Halo Grow Light & Planter"
 price: 49
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Brass Grow Lights in 2026: 5 Options Compared
+# Best Brass Grow Lights in 2027: 5 Options Compared
 
 We lined up the VerdeHydro 4000K Brass Halo Grow Light & Planter against four alternatives people compare it with — including the $14.00 budget pick and the $64.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 

@@ -1,14 +1,14 @@
 ---
-title: "Best Pre-Loved Books, Complete Board Games in 2026: 5 Options Compared"
+title: "Best Pre-Loved Books, Complete Board Games in 2027: 5 Options Compared"
 store: store-01-bizi-bees
 slug: best-of
 target_keyword: "board game bundle"
 product: "The Utah Reader & Game Night Box"
 price: 44
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
-# Best Pre-Loved Books, Complete Board Games in 2026: 5 Options Compared
+# Best Pre-Loved Books, Complete Board Games in 2027: 5 Options Compared
 
 We lined up the The Utah Reader & Game Night Box against four alternatives people compare it with — including the $14.00 budget pick and the $49.00 upgrade — on what is inside, what it costs to keep running, and what breaks first.
 
