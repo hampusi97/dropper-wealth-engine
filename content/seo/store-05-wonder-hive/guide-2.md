@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "sensory kit"
 product: "WonderHive 10-Frame Sensory Math Kit"
 price: 34
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Screen-Free Sensory Math Kits in 2027: 5 Options Compared

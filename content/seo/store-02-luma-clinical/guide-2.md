@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "microcurrent device"
 product: "LumaGlow 4-in-1 Red Light Sculpting Wand"
 price: 84
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best 630nm Red-Light Facial Wands in 2027: 5 Options Compared

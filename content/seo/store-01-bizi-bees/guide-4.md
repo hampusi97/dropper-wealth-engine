@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "reading journal printable"
 product: "The Utah Reader & Game Night Box"
 price: 44
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Libraries, Cafes & Family Centers: Bulk Pricing on Gift Box (10+ Units)

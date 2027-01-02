@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "lay flat notebook"
 product: "2027 Checkered Lay-Flat Weekly Planner"
 price: 39
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Archival Planners, Notebooks in 2027: 5 Options Compared

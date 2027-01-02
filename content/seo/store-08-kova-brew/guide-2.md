@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "barista tools"
 product: "Kova 0.1g Auto-Timer Flow-Rate Espresso Scale"
 price: 54
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Espresso Scales, Flow Control in 2027: 5 Options Compared

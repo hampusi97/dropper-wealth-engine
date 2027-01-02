@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "hotel scent"
 product: "Solace Anodized Waterless Cold-Air Diffuser"
 price: 69
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Waterless Cold-Air Diffusers in 2027: 5 Options Compared

@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "self watering planter"
 product: "VerdeHydro 4000K Brass Halo Grow Light & Planter"
 price: 49
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Brass Grow Lights in 2027: 5 Options Compared

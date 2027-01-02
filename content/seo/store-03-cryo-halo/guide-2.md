@@ -5,7 +5,7 @@ slug: best-of
 target_keyword: "cold therapy"
 product: "CryoHalo 2-Cap Continuous Rotation System"
 price: 49
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Best Cryotherapy Migraine Caps in 2027: 5 Options Compared

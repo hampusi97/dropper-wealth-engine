@@ -5,7 +5,7 @@ slug: versus
 target_keyword: "carbon plate insole"
 product: "ApexStride Carbon-Plate Energy Insoles"
 price: 59
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # ApexStride Carbon-Plate Energy Insoles vs the $14.00 Alternative

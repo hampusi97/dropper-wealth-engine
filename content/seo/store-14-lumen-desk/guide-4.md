@@ -5,7 +5,7 @@ slug: bulk-guide
 target_keyword: "deep work desk"
 product: "LumenDesk CRI 98+ Asymmetric Monitor Light Bar"
 price: 64
-updated: 2027-01-01
+updated: 2027-01-02
 ---
 
 # Remote Engineering & Design Teams: Bulk Pricing on Desk Lighting (10+ Units)
